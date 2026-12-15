@@ -1,3 +1,4 @@
+//Program to implement selection sort on an array from user input
 import java.util.*;
 class SelectionSort
 {
